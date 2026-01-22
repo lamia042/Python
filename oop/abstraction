@@ -1,0 +1,20 @@
+"""
+Abstraction - Quick Interview Notes
+----------------------------------
+- Hiding implementation details
+- Python uses abc module for abstract class
+"""
+
+from abc import ABC, abstractmethod
+
+class Vehicle(ABC):
+    @abstractmethod
+    def wheels(self):
+        pass
+
+class Car(Vehicle):
+    def wheels(self):
+        print("Car has 4 wheels")
+
+c = Car()
+c.wheels()
